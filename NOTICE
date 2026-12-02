@@ -1,0 +1,12 @@
+IrisOpenVideoLib
+Copyright (C) 2026 IrisOpenVideoLib contributors
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The code was first developed inside LocalCamHub (https://github.com/jeko1975/LocalCamHub),
+where the same modules are distributed under that project's license. Its rightsholders
+released this copy under Apache-2.0 on 2026-12-02.
+
+Portions are adapted from pyEzvizApi (Apache-2.0); see third_party/pyezvizapi/NOTICE.
+No vendor SDK, header, library, key, credential or camera recording is included.
+Brand names are used only to state compatibility.

@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "irisopenvideolib"
+version = "0.1.0"
+description = "Open multi-brand IP camera library: discovery, live, PTZ, settings, microSD, events and audio on your LAN, no vendor SDK"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE", "third_party/pyezvizapi/LICENSE", "third_party/pyezvizapi/NOTICE"]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["cryptography>=42"]
+
+[project.optional-dependencies]
+snapshot = ["Pillow>=10"]
+test = ["Pillow>=10", "tzdata"]
+
+[project.urls]
+Source = "https://github.com/jeko1975/IrisOpenVideoLib"
+Application = "https://github.com/jeko1975/LocalCamHub"
+
+[tool.setuptools.packages.find]
+include = ["iris*"]
