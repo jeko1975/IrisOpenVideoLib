@@ -19,6 +19,9 @@ If you have an IP camera you can test on your own network, we welcome reports
 from different brands, models, and firmware versions. You can also help with
 drivers, tests, or documentation.
 
+Pull requests from forks are welcome. The repository owner (`@jeko1975`) must
+approve each pull request before it can be merged into `main`.
+
 - [Submit a camera test](https://github.com/jeko1975/IrisOpenVideoLib/issues/new?template=camera-test.yml)
 - [Propose a collaboration](https://github.com/jeko1975/IrisOpenVideoLib/issues/new?template=collaboration.yml)
 - [Read the contribution guide](CONTRIBUTING.md)
