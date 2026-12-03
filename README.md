@@ -107,7 +107,7 @@ MediaMTX, which are not bundled.
 ## Development
 
 ```
-pip install -e .[test]
+python -m pip install -e ".[test]"
 python -m unittest discover -s tests
 ```
 

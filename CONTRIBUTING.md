@@ -38,7 +38,4 @@ For new camera support, start from the existing ONVIF driver and use fake
 devices or sanitized fixtures for automated tests. Document physical results
 with the model and firmware that you measured.
 
-```sh
-pip install -e .[test]
-python -m unittest discover -s tests
-```
+See [Development](README.md#development) for setup and the test command.
