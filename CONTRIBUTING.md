@@ -34,6 +34,9 @@ and volunteers a place to coordinate the work.
 
 Fork the repository, make your change in your fork, and open a pull request.
 Link any relevant issue and describe what you changed and how you checked it.
+The repository owner (@jeko1975) reviews pull requests and must approve them
+before they can be merged into `main`.
+
 For new camera support, start from the existing ONVIF driver and use fake
 devices or sanitized fixtures for automated tests. Document physical results
 with the model and firmware that you measured.
