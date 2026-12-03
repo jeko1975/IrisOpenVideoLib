@@ -1,0 +1,33 @@
+name: Ask to collaborate
+description: Offer to test cameras or help with drivers, fixtures or documentation.
+title: "[Collaboration] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Tell us how you would like to help. Follow-up happens in this public issue. Share camera models if useful and keep contact details, credentials, addresses and remote access links private.
+  - type: dropdown
+    id: interest
+    attributes:
+      label: How would you like to contribute?
+      multiple: true
+      options:
+        - Test cameras or firmware
+        - Develop or improve a driver
+        - Add automated tests or synthetic fixtures
+        - Improve documentation
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What could you help with?
+      description: If you can test hardware, list the brands and exact models you have access to and the firmware if known. Otherwise, describe the area you would like to work on.
+    validations:
+      required: true
+  - type: textarea
+    id: first-step
+    attributes:
+      label: First step or question
+      description: Link an existing issue, suggest a first task or tell us what guidance you need to get started.

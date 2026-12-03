@@ -1,5 +1,9 @@
 # IrisOpenVideoLib
 
+<img src="assets/brand/iris-logo.png" alt="IrisOpenVideoLib logo" width="420">
+
+[Project icon](assets/brand/iris-icon.png)
+
 *One eye on every camera.* The iris is the part of the eye that turns what
 comes through the lens into a clear view. IrisOpenVideoLib does the same for IP cameras:
 one open Python library to discover, watch, control and maintain cameras of
@@ -8,6 +12,16 @@ different brands on your own network, with no cloud account in between.
 > **Status: pre-release (0.1).** The code was extracted from
 > [LocalCamHub](https://github.com/jeko1975/LocalCamHub), where it runs today. Interfaces may
 > still change before 1.0; messages are partly in Italian.
+
+## Help test more cameras
+
+If you have an IP camera you can test on your own network, we welcome reports
+from different brands, models, and firmware versions. You can also help with
+drivers, tests, or documentation.
+
+- [Submit a camera test](https://github.com/jeko1975/IrisOpenVideoLib/issues/new?template=camera-test.yml)
+- [Propose a collaboration](https://github.com/jeko1975/IrisOpenVideoLib/issues/new?template=collaboration.yml)
+- [Read the contribution guide](CONTRIBUTING.md)
 
 ## What it does
 

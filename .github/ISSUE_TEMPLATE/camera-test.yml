@@ -1,0 +1,69 @@
+name: Report a camera test
+description: Share a result from your own camera so Iris can verify more models and firmware versions.
+title: "[Camera test] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Successful, partial and unsuccessful results are all helpful. See the [contribution guide](https://github.com/jeko1975/IrisOpenVideoLib/blob/main/CONTRIBUTING.md) to choose a test.
+
+        This issue is public. Remove credentials, tokens, IP and MAC addresses, serial numbers, identifying images, recordings and packet captures before posting.
+  - type: input
+    id: camera
+    attributes:
+      label: Camera make and exact model
+      description: Include the hardware revision if it is available.
+      placeholder: "Example: ExampleCam X2, hardware rev. B"
+    validations:
+      required: true
+  - type: input
+    id: firmware
+    attributes:
+      label: Firmware version
+      description: Include the full version or build number. Write “unknown” if it is unavailable.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Test environment
+      description: Include the Iris version or commit, operating system, Python version and driver, if known.
+      placeholder: "Example: Iris 0.1.0, Windows 11, Python 3.12, ONVIF"
+    validations:
+      required: true
+  - type: dropdown
+    id: evidence
+    attributes:
+      label: Where did you test?
+      multiple: true
+      options:
+        - Physical camera on my local network
+        - Simulated camera or loopback
+        - Vendor SDK comparison on a test bench
+    validations:
+      required: true
+  - type: textarea
+    id: results
+    attributes:
+      label: Features tested and observed results
+      description: Report each feature separately. Include expected and actual behavior, the test setup if it varied, and what you left untested.
+      placeholder: |
+        - Discovery: succeeds and identifies the model.
+        - Main stream: connects but stops after about 30 seconds.
+        - Snapshot: untested.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include relevant settings or a short sanitized error message. Use placeholders for any local endpoints or credentials.
+    validations:
+      required: true
+  - type: checkboxes
+    id: permission
+    attributes:
+      label: Test permission and public report
+      options:
+        - label: I was authorized to test any hardware involved and removed private and identifying data from this report.
+          required: true
