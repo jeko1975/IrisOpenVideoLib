@@ -2,6 +2,8 @@
 
 <img src="assets/brand/iris-logo.png" alt="IrisOpenVideoLib logo" width="420">
 
+[![Iris CI status on main](https://github.com/jeko1975/IrisOpenVideoLib/actions/workflows/tests.yml/badge.svg?branch=main&event=push)](https://github.com/jeko1975/IrisOpenVideoLib/actions/workflows/tests.yml)
+
 [Project icon](assets/brand/iris-icon.png)
 
 *One eye on every camera.* The iris is the part of the eye that turns what
@@ -19,8 +21,9 @@ If you have an IP camera you can test on your own network, we welcome reports
 from different brands, models, and firmware versions. You can also help with
 drivers, tests, or documentation.
 
-Pull requests from forks are welcome. The repository owner (`@jeko1975`) must
-approve each pull request before it can be merged into `main`.
+Pull requests from forks are welcome. Before a pull request can be merged into
+`main`, the automated tests must pass and the repository owner (`@jeko1975`)
+must approve it.
 
 - [Submit a camera test](https://github.com/jeko1975/IrisOpenVideoLib/issues/new?template=camera-test.yml)
 - [Propose a collaboration](https://github.com/jeko1975/IrisOpenVideoLib/issues/new?template=collaboration.yml)
