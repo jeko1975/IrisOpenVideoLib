@@ -84,7 +84,7 @@ unverified. [JPEG and PTZ audit][ptz-audit] · [C90 lens capabilities][c90-ptz]
 | Other brands or devices | Evidence to date |
 | --- | --- |
 | **Hikvision-branded devices** | The native driver has comparisons against the Hikvision SDK for measured commands. Physical results for named Hikvision-branded models are pending. [SDK coverage][sdk-coverage] |
-| **TP-Link Tapo** | Discovery has Tapo-specific hints, and compatible profiles can use the shared ONVIF driver. The documented Tapo integration checks used synthetic devices, with physical results per model pending. [Tapo integration][tapo] |
+| **TP-Link Tapo** | Discovery has Tapo-specific hints, and compatible profiles can use the shared ONVIF driver. A December 2026 read-only LAN check identified C310, C200 and C100 units, the C100 only through the unicast WS-Discovery fallback; live video, PTZ and settings on physical units are pending. [Tapo integration][tapo] |
 | **Other ONVIF brands and models** | Shared service discovery, profile selection, PTZ and snapshot paths have synthetic evidence. Physical compatibility can be recorded by model, firmware and operation. [Submit a camera test](https://github.com/jeko1975/IrisOpenVideoLib/issues/new?template=camera-test.yml) |
 
 **How to read the evidence.** `verified_physical` means the listed result
